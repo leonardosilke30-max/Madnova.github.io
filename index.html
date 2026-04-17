@@ -9,5 +9,48 @@
         <img src="assets/thumbnails/minecraft.png" alt="Minecraft">
         <span>Minecraft Classic</span>
     </a>
+<style>
+    body {
+    background-color: #121212; /* Dark background */
+    color: white;
+    font-family: 'Inter', sans-serif;
+    padding: 20px;
+}
 
+.game-grid {
+    display: grid;
+    /* This creates a flexible grid that fits any screen */
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.game-card {
+    background: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.game-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Makes images perfect squares */
+    object-fit: cover;
+}
+
+.game-card span {
+    padding: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+    color: #eee;
+}
+</style>
 </div>
